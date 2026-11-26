@@ -1,0 +1,6 @@
+{
+  "name": "NIKE — MOVE BEYOND | 3D Brand & Footwear Showroom",
+  "description": "An independent, unofficial 3D digital brand concept showcasing Nike footwear silhouettes, interactive 3D customization, exploded cushioning engineering, and editorial sport collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
